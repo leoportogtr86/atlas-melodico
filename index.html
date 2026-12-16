@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#f8efe6">
+    <meta name="description" content="Ouça 1.001 padrões melódicos e treine no braço da guitarra.">
+    <title>Atlas Melódico • 1.001 padrões para guitarra</title>
+  </head>
+  <body>
+    <a class="skip" href="#practice">Pular para o treino</a>
+    <header class="wrap top">
+      <a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 40 32"><path d="M2 14v4M8 9v14M14 3v26M20 7v18M26 3v26M32 9v14M38 14v4"/></svg>Atlas Melódico</a>
+      <nav aria-label="Navegação"><a href="#practice">Praticar</a><a href="#catalog">Catálogo</a><a href="#families">Famílias</a><a href="#about">Sobre</a></nav>
+    </header>
+    <main class="wrap" id="top">
+      <div class="intro">
+        <h1>1.001 padrões melódicos</h1>
+        <p>Ouça a frase, veja no braço e leve para a guitarra.</p>
+      </div>
+      <section class="studio" id="practice" aria-labelledby="pattern-name" tabindex="-1">
+        <div class="identity">
+          <p class="eyebrow" id="pattern-id">Padrão atual</p>
+          <h2 id="pattern-name">Degraus em terças</h2>
+          <p class="tag" id="pattern-family"></p>
+          <p id="pattern-tip"></p>
+          <button id="star" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> Favoritar</button>
+        </div>
+        <div class="diagrams">
+          <figure><figcaption>Contorno melódico</figcaption><div id="melody"></div></figure>
+          <figure><figcaption>Braço da guitarra <span>· afinação padrão</span></figcaption><div id="board"></div></figure>
+          <details><summary>Ver notas e digitação passo a passo</summary><ol id="note-list"></ol></details>
+        </div>
+        <div class="controls">
+          <div class="transport">
+            <button class="primary" id="play" type="button"><span aria-hidden="true">▶</span> Ouvir</button>
+            <button id="loop" type="button" aria-pressed="false"><span aria-hidden="true">↻</span> Loop</button>
+          </div>
+          <label for="bpm">BPM</label><input id="bpm" type="number" min="35" max="240" step="1" value="80" inputmode="numeric" aria-describedby="tempo-hint">
+          <label for="key">Tonalidade</label><select id="key"></select>
+          <p id="tempo-hint">35–240 BPM</p>
+          <p id="audio-status" role="status">Toque em Ouvir para começar.</p>
+        </div>
+      </section>
+
+      <section id="catalog" aria-labelledby="catalog-title">
+        <div class="catalog-head"><h2 id="catalog-title">Catálogo de padrões</h2><p>Explore, ouça e pratique no seu ritmo.</p></div>
+        <div class="filterbar">
+          <label class="search"><span class="sr">Buscar padrão</span><input type="search" id="search" placeholder="Buscar por nome, escala ou #"></label>
+          <label>Família <select id="family"><option value="">Todas as famílias</option></select></label>
+          <label>Escala <select id="scale"><option value="">Todas as escalas</option></select></label>
+          <label class="checkbox"><input type="checkbox" id="favorites"> Só favoritos</label>
+        </div>
+        <div class="browse" aria-label="Paginação do catálogo">
+          <p id="result-count" role="status"></p>
+          <button id="prev" aria-label="Página anterior">‹</button>
+          <label>Página <input type="number" inputmode="numeric" min="1" value="1" id="page"> <span id="page-max"></span></label>
+          <button id="next" aria-label="Próxima página">›</button>
+        </div>
+        <div class="column-head" aria-hidden="true"><span>#</span><span>Padrão / escala</span><span>Família</span><span>Contorno melódico</span></div>
+        <ul id="results" aria-label="Padrões encontrados"></ul>
+        <p id="empty" hidden>Nenhum padrão encontrado. Experimente limpar a busca ou mudar os filtros.</p>
+      </section>
+      <section class="learn" id="families" aria-labelledby="family-title">
+        <h2 id="family-title">Sete jeitos de construir uma frase</h2>
+        <p>Escolha uma família para explorar o que muda na melodia.</p>
+        <ul id="family-guide"></ul>
+      </section>
+    </main>
+    <footer class="wrap" id="about">
+      <h2>Sobre o Atlas</h2>
+      <p>Exercícios gerados a partir de pequenas ideias melódicas, sem transcrições de músicas. As notas soam por síntese no navegador. O braço mostra uma digitação possível, não a única.</p>
+      <a href="https://github.com/leoportogtr86/atlas-melodico">Código e documentação no GitHub</a>
+    </footer>
+    <noscript><p class="wrap">Ative o JavaScript para explorar o catálogo e ouvir as frases.</p></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

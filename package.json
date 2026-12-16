@@ -1,0 +1,29 @@
+{
+  "name": "atlas-melodico",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "motion": "15.0.3"
+  },
+  "devDependencies": {
+    "vite": "8.4.4"
+  },
+  "private": true
+}
